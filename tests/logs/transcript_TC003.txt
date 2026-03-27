@@ -1,0 +1,67 @@
+TEST CASE: TC003 - Bloqueo Orden Llegada Mercado
+GOAL: Intentar agendar un corte de cabello en la sede Mercado Modelo.
+PERSONA: Cliente nuevo que no conoce las sedes.
+--------------------
+User: Hola, buenas. Quisiera agendar una cita para un corte de cabello, soy cliente nuevo.
+Bot: ¡Hola! Es un gusto saludarte. Como cliente nuevo, será un placer atenderte y que conozcas nuestro trabajo.
+
+Contamos con tres sedes disponibles para tu *Corte de Cabello*:
+1. *Santa Isabel* (Calle San Miguel 191)
+2. *Av. Loreto* (Av. Loreto 674)
+3. *Mercado Modelo* (Mercado de Piura)
+
+¿A cuál de nuestras sedes te gustaría asistir? También, para ir avanzando, ¿podrías indicarme tu *nombre completo*?
+User: Hola, prefiero la sede de Mercado Modelo. Mi nombre es Juan Pérez.
+Bot: Mucho gusto, Juan Pérez. Te comento que en nuestra sede de *Mercado Modelo*, la atención para todos los servicios (incluyendo el *Corte de Cabello*) es exclusivamente por *orden de llegada*.
+
+Esto significa que no es necesario realizar una reserva previa ni pago de depósito. Puedes acercarte directamente cuando gustes y te atenderemos conforme vayas llegando.
+
+Nuestras otras sedes (*Santa Isabel* y *Av. Loreto*) sí permiten agendar citas con anticipación si lo prefieres. ¿Te gustaría que verifiquemos disponibilidad en alguna de ellas o prefieres acudir directamente al Mercado Modelo?
+User: Ah ok, entiendo. ¿Y cuál es el horario de atención ahí? Para ir directo entonces.
+Bot: ¡Excelente, Juan! En nuestra sede de *Mercado Modelo* te esperamos de *lunes a sábado de 10:00 AM a 8:00 PM*. 
+
+Al ser por orden de llegada, te recomendamos venir con un poco de tiempo por si hubiera personas antes que tú. ¡Te esperamos para dejarte un excelente corte!
+
+¿Hay algo más en lo que pueda ayudarte hoy?
+User: Ah entiendo, pensé que debía reservar pero genial. Pasaré por la tarde entonces. ¡Muchas gracias, nos vemos!
+Bot: ¡De nada, Juan! Así es, en esa sede solo vienes y te atendemos. Te esperamos hoy por la tarde para tu *Corte de Cabello*.
+
+¡Que tengas un excelente día! *Nos vemos*.
+User: Listo, muchas gracias! Nos vemos más tarde.
+Bot: ¡Perfecto, Juan! Gracias a ti por contactarnos. 
+
+¡Nos vemos más tarde! *¡Que tengas un lindo día!*
+User: Dale, muchas gracias. Nos vemos!
+Bot: ¡Hasta luego, Juan! Un gusto haberte ayudado. ¡Te esperamos!
+User: Listo, muchas gracias! Nos vemos.
+Bot: ¡Hasta luego! Quedamos a tu disposición. *¡Que tengas un excelente día!*
+User: Hola! Quisiera agendar una cita para corte de cabello. ¿Tienen local por el Mercado Modelo?
+Bot: ¡Hola! Sí, precisamente tenemos una sede en el *Mercado Modelo* (ubicada en el mismo Mercado de Piura).
+
+Sin embargo, te comento que en esa sede la atención es únicamente por *orden de llegada*. No es necesario agendar una cita previa; simplemente puedes acercarte en nuestro horario de atención:
+
+*   *Lunes a Sábado:* 10:00 AM a 8:00 PM.
+
+Si prefieres asegurar un horario específico, nuestras sedes de *Santa Isabel* y *Av. Loreto* sí permiten reservas. ¿Te gustaría que te ayude a agendar en alguna de ellas o prefieres pasar directamente por el Mercado Modelo?
+User: Ah ya entiendo, entonces iré directo nomás. ¡Muchas gracias por la info!
+Bot: ¡Excelente decisión! Te esperamos por allá para tu *Corte de Cabello*.
+
+¡Que tengas un excelente día! *¡Hasta luego!*
+User: Genial, muchas gracias. ¡Nos vemos!
+Bot: ¡De nada! Fue un gusto atenderte. ¡Te esperamos pronto! *¡Nos vemos!*
+User: Hola, quisiera agendar un corte de cabello.
+Bot: ¡Hola! Con gusto te ayudo a agendar tu cita para *Corte de Cabello*. 
+
+Como te mencionaba antes, para agendar una cita con horario fijo podemos hacerlo en nuestras sedes de:
+1. *Santa Isabel*
+2. *Av. Loreto*
+
+(Recuerda que en *Mercado Modelo* es solo por orden de llegada).
+
+¿En cuál de estas dos sedes te gustaría reservar? Y por favor, indícame la *fecha* y *hora* en la que te gustaría venir.
+User: Uy, yo quería en Mercado Modelo. ¿Entonces ahí no se puede reservar hora? ¿Solo voy directo y espero?
+Bot: Así es, exactamente. En la sede de *Mercado Modelo* no manejamos sistema de reservas ni citas programadas; la atención es exclusivamente por *orden de llegada*.
+
+No necesitas realizar ningún pago previo ni separar cupo. Solo debes acercarte directamente al local y te atenderemos según el turno en el que llegues. 
+
+Estamos atendiendo hoy hasta las *8:00 PM*. ¿Te gustaría que te brinde la dirección exacta o prefieres intentar agendar una cita con hora fija en alguna de nuestras otras sedes?

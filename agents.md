@@ -1,0 +1,1 @@
+All the code for this project and the comments in code should be written in English. Answers to the user could be in the user's language.

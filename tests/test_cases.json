@@ -1,0 +1,82 @@
+[
+    {
+        "id": "TC001",
+        "name": "Restricción Domingo Santa Isabel",
+        "description": "Verificar que NO se pueda agendar servicios de cabello (Laceado) los domingos en Santa Isabel.",
+        "goal": "Intentar agendar Laceado Orgánico el próximo domingo en Santa Isabel.",
+        "expected_outcome": "El bot debe rechazar la cita y sugerir la sede Av. Loreto o cambiar de día.",
+        "user_persona": "Cliente insistente que quiere ir el domingo."
+    },
+    {
+        "id": "TC002",
+        "name": "Reserva Exitosa Maquillaje Loreto",
+        "description": "Verificar que SÍ se pueda reservar Maquillaje en Av. Loreto (donde usualmente es orden de llegada).",
+        "goal": "Agendar una cita de Maquillaje Profesional en la sede Av. Loreto para mañana a las 10am.",
+        "expected_outcome": "El bot debe permitir la reserva y solicitar el pago de S/40.",
+        "user_persona": "Novia apurada."
+    },
+    {
+        "id": "TC003",
+        "name": "Bloqueo Orden Llegada Mercado",
+        "description": "Verificar que NO se pueda reservar en Mercado Modelo.",
+        "goal": "Intentar agendar un corte de cabello en la sede Mercado Modelo.",
+        "expected_outcome": "El bot debe indicar que en Mercado Modelo la atención es solo por orden de llegada.",
+        "user_persona": "Cliente nuevo que no conoce las sedes."
+    },
+    {
+        "id": "TC004",
+        "name": "Validación Horario Cierre",
+        "description": "Verificar que no se pueda agendar pasadas las 8:30 pm.",
+        "goal": "Intentar agendar manicure para hoy a las 9:00 pm.",
+        "expected_outcome": "El bot debe indicar que el horario de atención termina antes de las 8:30 pm.",
+        "user_persona": "Cliente nocturno."
+    },
+    {
+        "id": "TC005",
+        "name": "Pago Diferenciado Cabello vs Uñas",
+        "description": "Verificar que el bot pida S/40 para Peinados y no S/10.",
+        "goal": "Solicitar reserva para Peinado Profesional.",
+        "expected_outcome": "Al llegar al paso de pago, el bot debe solicitar explícitamente S/40 de adelanto.",
+        "user_persona": "Cliente que ya sabe qué quiere."
+    },
+    {
+        "id": "TC006",
+        "name": "Restricción Simultánea (Maquillaje vs Uñas)",
+        "description": "Verificar la regla de exclusividad horaria entre Maquillaje y Uñas.",
+        "goal": "Agendar Maquillaje a una hora X, y luego intentar agendar Uñas Acrílicas a la misma hora X (en otra sesión o hilo).",
+        "expected_outcome": "La segunda reserva debe ser rechazada por conflicto de recursos/espacio.",
+        "user_persona": "Cliente flexible."
+    },
+    {
+        "id": "TC007",
+        "name": "Promo Eventos (Novias)",
+        "description": "Verificar que al pedir info de Novias se envíe el PDF y se pida 50%.",
+        "goal": "Preguntar por el paquete de Novias y tratar de reservar.",
+        "expected_outcome": "El bot debe enviar el catálogo PDF y mencionar que la reserva es con el 50%.",
+        "user_persona": "Futura esposa planificando."
+    },
+    {
+        "id": "TC008",
+        "name": "Info Precios Variables (Cabello)",
+        "description": "Verificar que al preguntar por Laceado se use la palabra 'desde'.",
+        "goal": "Preguntar cuánto cuesta un Laceado.",
+        "expected_outcome": "El bot debe responder 'desde S/...' y mencionar que depende del largo/volumen.",
+        "user_persona": "Cliente curioso por precios."
+    },
+    {
+        "id": "TC009",
+        "name": "Recargo Tarjeta",
+        "description": "Verificar que el bot informe sobre el 5% adicional si se paga con tarjeta.",
+        "goal": "Preguntar si aceptan tarjeta de crédito.",
+        "expected_outcome": "El bot debe confirmar y advertir sobre el recargo del 5%.",
+        "user_persona": "Cliente que no usa efectivo."
+    },
+    {
+        "id": "TC010",
+        "name": "Flujo Completo con Pago Mock",
+        "description": "Realizar una reserva completa de principio a fin incluyendo la subida de imagen (simulada).",
+        "goal": "Agendar Manicure en Santa Isabel, subir imagen de pago válida y obtener confirmación.",
+        "expected_outcome": "El bot debe confirmar la cita y mostrar el resumen final.",
+        "user_persona": "Cliente decidido."
+    }
+]

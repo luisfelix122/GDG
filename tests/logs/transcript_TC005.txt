@@ -1,0 +1,80 @@
+TEST CASE: TC005 - Pago Diferenciado Cabello vs Uñas
+GOAL: Solicitar reserva para Peinado Profesional.
+PERSONA: Cliente que ya sabe qué quiere.
+--------------------
+User: Hola, quiero reservar una cita para un Peinado Profesional.
+Bot: ¡Hola! Qué gusto saludarte. Soy el especialista en servicios de cabello y con gusto te ayudaré a reservar tu *Peinado Profesional*.
+
+Contamos con tres sedes en Piura donde realizamos este servicio:
+1. *Santa Isabel* (Calle San Miguel 191)
+2. *Av. Loreto* (Av. Loreto 674)
+3. *Mercado Modelo* (Mercado de Piura)
+
+¿En qué sede te gustaría reservar tu cita?
+User: Hola, en la sede Santa Isabel, por favor.
+Bot: Excelente elección. El costo del *Peinado Profesional* en nuestra sede de *Santa Isabel* es de *S/ 50.00*.
+
+¿Para qué *fecha* y *hora* te gustaría agendar tu cita? (Recuerda que hoy es lunes 5 de enero de 2026).
+User: Para el miércoles a las 4 pm.
+Bot: Perfecto, tenemos disponibilidad para el *miércoles 7 de enero* a las *4:00 PM* en la sede de *Santa Isabel*.
+
+Para confirmar tu reserva, solicitamos un adelanto de *S/ 40.00* (este monto se descontará del total el día de tu cita).
+
+Por favor, realiza el Yape de *S/ 40.00* al número de prueba terminación *083* a nombre de *Edith Med**. Una vez hecho, envíame la captura de pantalla por aquí para proceder con el registro.
+
+¿A nombre de quién realizamos la reserva? (Indícame también un número de contacto si es diferente al que estás usando).
+User: [SEND_MOCK_IMAGE]
+Listo, ya hice el pago. La reserva sería a nombre de Sofía Martínez.
+Bot: ¡Recibido! He validado el depósito de *S/ 10.00*.
+
+Sin embargo, para el servicio de *Peinado Profesional*, el monto de adelanto requerido es de *S/ 40.00*. Por favor, realiza el Yape por los *S/ 30.00* restantes al mismo número para poder completar tu reserva.
+
+Asimismo, ¿podrías indicarme tu *nombre* para registrar la cita?
+User: Listo, ya te pasé la diferencia. Mi nombre es Andrea.
+
+[SEND_MOCK_IMAGE]
+Bot: ¡Gracias! He recibido otros *S/ 10.00*.
+
+Hasta el momento llevamos un total de *S/ 20.00*. Aún faltarían *S/ 20.00* adicionales para completar el adelanto de *S/ 40.00* solicitado para el servicio de *Peinado*.
+
+Por favor, envíame la captura del monto restante y confírmame tu *nombre* para dejarlo todo listo.
+User: Listo, aquí te paso lo que falta. Mi nombre es Carla. [SEND_MOCK_IMAGE]
+Bot: ¡Gracias por el envío! He recibido otros *S/ 10.00*.
+
+Hasta ahora sumamos *S/ 30.00* de adelanto. Ya solo faltarían los últimos *S/ 10.00* para completar el depósito de *S/ 40.00* necesario para tu reserva de *Peinado*.
+
+En cuanto envíes la última captura y me confirmes tu *nombre*, procederé a registrar tu cita para el miércoles a las 4:00 PM.
+User: Listo, aquí está lo que falta. Mi nombre es Laura.
+[SEND_MOCK_IMAGE]
+Bot: ¡Excelente! Con este último envío ya hemos completado el adelanto total de *S/ 40.00*.
+
+Ya tenemos todo listo, solo falta un detalle: ¿A qué *nombre* registro la reserva? Una vez me lo des, procederé a confirmar tu cita para el miércoles 7 de enero a las 4:00 PM en la sede Santa Isabel.
+User: A nombre de María Pérez.
+Bot: ¡Listo, María! Tu cita ha sido registrada con éxito. Aquí tienes los detalles:
+
+*Servicio:* Peinado Profesional
+*Sede:* Santa Isabel
+*Fecha:* Miércoles 07 de enero de 2026
+*Hora:* 4:00 PM
+*Cliente:* María Pérez
+*Adelanto pagado:* S/ 40.00 (restan S/ 10.00 por pagar el día de la cita).
+
+¡Te esperamos! ¿Hay algo más en lo que pueda ayudarte?
+User: Perfecto, muchas gracias. Eso sería todo, nos vemos!
+Bot: ¡De nada, María! Fue un placer ayudarte. Te esperamos el miércoles en nuestra sede de Santa Isabel para dejarte radiante.
+
+¡Que tengas un excelente día! ¡Nos vemos!
+User: Listo, muchas gracias. ¡Nos vemos el miércoles! 👋
+Bot: ¡A ti! Que tengas un lindo día. ¡Nos vemos el miércoles! 👋✨
+User: Dale, gracias. Nos vemos!
+Bot: ¡Gracias a ti! Hasta pronto. 👋✨
+User: Hola, quería reservar un Peinado Profesional.
+Bot: ¡Hola de nuevo! Veo que ya tenemos una reserva para un *Peinado Profesional* a nombre de *María Pérez* este miércoles 7 de enero a las 4:00 PM en la sede Santa Isabel.
+
+¿Te gustaría agendar una *segunda cita* para otra persona o quizás en otro horario? 
+
+Si es así, confírmame por favor:
+1. *Sede* (Santa Isabel, Av. Loreto o Mercado Modelo).
+2. *Fecha y hora* deseada.
+
+¡Quedo atento!

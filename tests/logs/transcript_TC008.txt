@@ -1,0 +1,83 @@
+TEST CASE: TC008 - Info Precios Variables (Cabello)
+GOAL: Preguntar cuánto cuesta un Laceado.
+PERSONA: Cliente curioso por precios.
+--------------------
+User: Hola! Cuánto cuesta un laceado?
+Bot: ¡Hola! Qué gusto saludarte. Soy la especialista en servicios de cabello y con gusto te ayudo.
+
+Para los laceados, manejamos dos tipos principales con un precio base de *S/ 200.00*:
+
+1. *Laceado Orgánico*: Ideal para un acabado natural y saludable.
+2. *Laceado Japonés*: Perfecto si buscas un liso más extremo y duradero.
+
+Ten en cuenta que el precio final es *variable* y dependerá del largo y volumen de tu cabello.
+
+¿Te gustaría agendar una cita o tienes alguna preferencia por alguno de ellos?
+User: Hola! Tengo el cabello largo hasta la cintura, ¿cuánto me saldría el orgánico más o menos?
+Bot: Para un cabello largo hasta la cintura, el precio del *Laceado Orgánico* definitivamente será mayor al precio base de *S/ 200.00*, ya que se requiere mayor cantidad de producto y tiempo de aplicación. 
+
+El monto exacto lo determinará la especialista al evaluarte personalmente en el salón. ¿Te gustaría que verifiquemos disponibilidad para una cita? Así podrías recibir una cotización exacta y realizarte el servicio. 
+
+Dime en qué sede te gustaría atenderte: *Santa Isabel*, *Av. Loreto* o *Mercado Modelo*.
+User: Dale, entiendo. Prefiero la sede Av. Loreto.
+Bot: Entiendo, en la sede *Av. Loreto* el servicio de *Laceado Orgánico* se atiende por *orden de llegada*, por lo que no es necesario (ni posible) agendar una cita previa.
+
+Te recomiendo acudir con tiempo para que puedan evaluarte y atenderte con calma. ¡Te esperamos!
+
+¿Hay algo más en lo que pueda ayudarte? Tal vez consultar sobre otro servicio o sede.
+User: Ah dale, entiendo. ¿Y qué precio tiene el laceado?
+Bot: Como te comentaba, el precio base para los laceados (tanto el *Orgánico* como el *Japonés*) es de *S/ 200.00*. 
+
+Sin embargo, como tienes el cabello hasta la cintura, el costo final será mayor debido al volumen y largo. La especialista en la sede *Av. Loreto* te dará el presupuesto exacto una vez que vea tu cabello en persona.
+
+¿Te gustaría saber los horarios de atención de esa sede o alguna otra información?
+User: Ah entiendo, gracias por el dato. ¿Y cuáles son los horarios de atención en Av. Loreto?
+Bot: ¡Claro que sí! Con gusto te brindo esa información.
+
+Nuestra sede de *Av. Loreto* está ubicada en *Av. Loreto 674, Piura (frente al Hotel Costa del Sol)*.
+
+El horario de atención para todas nuestras sedes es de *lunes a sábado de 10:00 AM a 8:00 PM*.
+
+Como te mencionó mi compañero, el servicio de laceado en esta sede es por *orden de llegada*, así que puedes acercarte en el momento que mejor te acomode dentro de ese horario.
+
+¿Hay algo más en lo que te pueda ayudar?
+User: Ah ok, entiendo. ¿Y cuánto cuesta el laceado?
+Bot: ¡Hola de nuevo! Claro, te refresco la información:
+
+Tanto el *Laceado Orgánico* como el *Laceado Japonés* tienen un precio base desde los *S/ 200.00*.
+
+Como me comentaste que tienes el cabello largo hasta la cintura, el precio final será *variable* y mayor al base, ya que depende del largo y el volumen total. La especialista en la sede te dará el monto exacto tras una breve evaluación física.
+
+Recuerda que en la sede *Av. Loreto* atendemos por *orden de llegada* de lunes a sábado de 10:00 AM a 8:00 PM.
+
+¿Te gustaría consultar algo más sobre estos servicios?
+User: Ah ya entiendo, entonces pasaré por el local para que me evalúen y me den el precio exacto. ¡Gracias! 👋
+Bot: ¡Excelente decisión! Te esperamos en nuestra sede de *Av. Loreto* para dejar tu cabello espectacular.
+
+Si tienes cualquier otra duda más adelante, ¡aquí estaré para ayudarte! Que tengas un lindo día. 👋✨
+User: Una consulta más, ¿qué precio tiene el laceado?
+Bot: Como te mencionaba, el precio de los laceados (Orgánico o Japonés) inicia desde los *S/ 200.00*.
+
+Sin embargo, para un cabello largo como el tuyo (hasta la cintura), el costo será superior a ese monto base. El precio exacto te lo brindará la especialista en el local de *Av. Loreto* luego de evaluar el volumen y estado de tu cabello.
+
+¡Te esperamos por allá para darte el presupuesto final! ¿Deseas saber algo más?
+User: Ah dale, entiendo. Gracias por la info, pasaré por el local entonces.
+Bot: ¡Perfecto! Será un gusto recibirte en nuestra sede de *Av. Loreto*. 
+
+¡Que tengas un excelente día! 👋✨
+User: Disculpa, una consulta más, ¿qué precio tienen los laceados?
+Bot: No te preocupes, con gusto te lo repito:
+
+El precio base de nuestros laceados (*Orgánico* y *Japonés*) es desde los *S/ 200.00*.
+
+Como tu cabello es largo (a la cintura), el costo final será mayor a ese monto y dependerá de la evaluación que te hagan en el local según el volumen y cantidad de producto necesario.
+
+¡Te esperamos en *Av. Loreto*! 👋✨
+User: Ah ya, entiendo. Gracias por la info, pasaré por el local entonces. ¡Nos vemos!
+Bot: ¡De nada! Será un placer atenderte. ¡Nos vemos pronto en el salón! Que tengas un excelente día. 👋✨
+User: Una consulta más, ¿cuánto cuesta un laceado?
+Bot: ¡Claro! El precio para un laceado (ya sea *Orgánico* o *Japonés*) comienza desde los *S/ 200.00*.
+
+Como me comentaste que tienes el cabello largo hasta la cintura, el precio final será mayor a ese monto base, ya que depende del volumen y la cantidad de producto que se utilice. El costo exacto te lo darán las especialistas directamente en el salón de *Av. Loreto* tras evaluarte.
+
+¡Te esperamos por allá! 👋✨

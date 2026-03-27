@@ -1,0 +1,71 @@
+TEST CASE: TC006 - Restricción Simultánea (Maquillaje vs Uñas)
+GOAL: Agendar Maquillaje a una hora X, y luego intentar agendar Uñas Acrílicas a la misma hora X (en otra sesión o hilo).
+PERSONA: Cliente flexible.
+--------------------
+User: Hola! 👋 Quisiera reservar un turno para maquillaje el viernes a las 4 pm, porfa.
+Bot: Lo siento, tuve un error interno.
+User: Uy, qué pasó? 😅 No te preocupes. ¿Intento agendar de nuevo?
+Bot: ¡Hola! Con gusto te ayudo a agendar tu cita de maquillaje. ✨
+
+Para poder verificar la disponibilidad este viernes a las 4:00 pm, ¿en qué sede te gustaría atenderte? Contamos con las siguientes sedes:
+
+* *Santa Isabel* (Carabayllo)
+* *San Felipe* (Comas)
+* *Pascana* (Comas)
+
+¡Quedo atenta a tu respuesta! 😊
+User: En la sede San Felipe, por favor.
+Bot: Disculpa la confusión, pero actualmente en nuestro sistema solo tengo disponibles las sedes de *Santa Isabel*, *Av. Loreto* y *Mercado Modelo* para reservas. ¿Te gustaría agendar en alguna de ellas?
+
+Para el servicio de *Maquillaje*, el precio es de *S/ 50.00*.
+
+Si eliges una de estas sedes, puedo verificar inmediatamente la disponibilidad para este viernes 9 de enero a las 4:00 pm. ✨
+User: Sí, perfecto. Que sea en la sede de Av. Loreto a las 4 pm.
+Bot: ¡Excelente noticia! Tenemos disponibilidad en la sede *Av. Loreto* para el viernes 9 de enero a las 4:00 pm. ✨
+
+Para proceder con la reserva, ¿podrías indicarme tu *nombre completo*, por favor?
+
+Ten en cuenta que para confirmar la cita de maquillaje, solicitamos un adelanto de *S/ 40.00*. Una vez que me des tu nombre, te daré los detalles para el pago. 😊
+User: Claro, soy María Pérez.
+Bot: Mucho gusto, *María Pérez*. Para finalizar la reserva de tu cita de maquillaje en la sede *Av. Loreto* este viernes a las 4:00 pm, por favor realiza el Yape de *S/ 40.00* al número de prueba terminación *083* a nombre de *Edith Med**.
+
+Envíame la captura del comprobante por aquí para confirmar tu turno. ¡Espero tu mensaje! 😊
+User: Listo, ya hice el pago. Aquí te paso la captura.
+
+[SEND_MOCK_IMAGE]
+Bot: ¡Recibido! Sin embargo, tuve un pequeño inconveniente técnico al registrar tus datos. 😅
+
+Parece que el número de contacto es un poco largo para mi sistema. ¿Podrías brindarme un *número de teléfono* (de 9 dígitos) para completar tu reserva de maquillaje en la sede *Av. Loreto*? 
+
+¡Con eso ya lo dejamos listo! ✨
+User: Ah, disculpa, se me fue un dígito. Mi número es 912345678.
+Bot: ¡Listo, *María Pérez*! Tu cita ha sido reservada con éxito. ✨
+
+Aquí tienes los detalles de tu turno:
+* *Servicio:* Maquillaje
+* *Sede:* Av. Loreto
+* *Fecha:* Viernes, 09 de enero de 2026
+* *Hora:* 4:00 PM
+* *ID de Cita:* 16
+
+El pago de S/ 40.00 ha sido registrado. El saldo restante de S/ 10.00 se cancelará en el local. ¡Te esperamos para dejarte radiante! 💖 😊
+User: ¡Genial! Muchas gracias, nos vemos ese día. 👋
+Bot: ¡De nada, María! Ha sido un gusto ayudarte. ✨
+
+Nos vemos el viernes en la sede de Av. Loreto. Si necesitas algo más, no dudes en escribirme. ¡Que tengas un excelente día! 👋😊
+User: Gracias! Ah, una consulta más antes de irme: ¿sería posible agendar también uñas acrílicas a esa misma hora? Para aprovechar el tiempo. 🙏
+Bot: ¡Claro, María! Entiendo perfectamente que quieras aprovechar el tiempo. 💅✨
+
+Te comento que para el servicio de *Uñas Acrílicas* en la sede *Av. Loreto*, el precio es de *S/ 80.00*.
+
+Sin embargo, en esta sede específica, la atención para uñas es por *orden de llegada* y no se manejan reservas con horario fijo. Mi recomendación es que, como ya tienes tu cita de maquillaje a las 4:00 pm, llegues un poquito antes o consultes al personal apenas llegues para que puedan anotarte en el orden de atención de ese momento.
+
+¿Te gustaría que te ayude con alguna otra consulta? 😊
+User: Ah entiendo, dale no hay problema. Llegaré un poco antes entonces para ver si alcanzo. Muchas gracias por la info! 👋
+Bot: ¡Excelente idea, María! Llegar con un poco de anticipación te ayudará mucho. 😊
+
+Fue un placer atenderte. ¡Te esperamos el viernes para tu cita de maquillaje! Que tengas un lindo día. 👋✨
+User: ¡Dale, perfecto! Muchas gracias. Nos vemos el viernes. 👋
+Bot: ¡A ti, María! Nos vemos el viernes. ¡Cuídate mucho! 👋😊
+User: Dale, muchas gracias! Nos vemos el viernes. Chau 👋
+Bot: ¡Chau, María! ¡Cuídate! 👋✨

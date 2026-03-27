@@ -1,0 +1,81 @@
+TEST CASE: TC002 - Reserva Exitosa Maquillaje Loreto
+GOAL: Agendar una cita de Maquillaje Profesional en la sede Av. Loreto para mañana a las 10am.
+PERSONA: Novia apurada.
+--------------------
+User: Hola! Necesito agendar urgente un Maquillaje Profesional en la sede Av. Loreto para mañana a las 10am 🙏🏻
+Bot: ¡Hola! Qué gusto saludarte. Tengo disponibilidad para tu cita de *Maquillaje* en nuestra sede de *Av. Loreto* para mañana *martes 06 de enero a las 10:00 am*.
+
+El costo del servicio es de *S/ 50.00*. Para confirmar la reserva, es necesario realizar un adelanto de *S/ 40.00*.
+
+Por favor realiza el Yape de *S/ 40.00* al número de prueba terminación *083* a nombre de *Edith Med*. Envíame la captura del comprobante por aquí.
+
+¿A nombre de quién registro la cita? Por favor indícame tu nombre completo.
+User: [SEND_MOCK_IMAGE]
+
+Listo, ya hice el pago. La cita es a nombre de Camila Torres. Por fa confírmame rápido que estoy corriendo con los preparativos de la boda y necesito asegurar el turno!! 🙏👰‍♀️
+Bot: ¡Muchas gracias por el envío! He recibido la confirmación de tu pago.
+
+Sin embargo, noto que el monto enviado es de *S/ 10.00*. Para el servicio de *Maquillaje*, el adelanto requerido para asegurar la cita es de *S/ 40.00*. ¿Podrías por favor completar la diferencia de *S/ 30.00* y enviarme la captura?
+
+Asimismo, por favor indícame tu *nombre completo* para poder dejar agendada tu cita en nuestro sistema. ¡Muchas gracias!
+User: Uy disculpa, me equivoqué. Aquí te paso la diferencia de los 30 soles. 
+
+Mi nombre es Camila Torres. Confírmame rápido porfa que estoy súper apurada!
+
+[SEND_MOCK_IMAGE]
+Bot: ¡Recibido! He validado este segundo abono de *S/ 10.00*.
+
+Sumando ambos pagos, llevamos un total de *S/ 20.00*. Aún nos faltaría completar los *S/ 20.00* restantes para llegar al depósito de *S/ 40.00* que requiere el servicio de *Maquillaje*.
+
+Por favor, envíame la captura de la diferencia faltante y no olvides confirmarme tu *nombre completo* para procesar tu reserva de inmediato. ¡Quedo atenta!
+User: Ay ya, perdón, es que estoy corriendo con mil cosas. Aquí te paso la diferencia de los 20 soles. Mi nombre es Camila Torres. Confírmame porfa 🙏
+
+[SEND_MOCK_IMAGE]
+Bot: ¡Recibido! He validado este tercer abono de *S/ 10.00*.
+
+Sumando los pagos enviados, llevamos un total de *S/ 30.00*. Ya solo faltaría completar los últimos *S/ 10.00* para alcanzar el depósito de *S/ 40.00* necesario para tu cita de *Maquillaje*.
+
+Por favor, envíame la captura de la diferencia y confírmame tu *nombre completo* para finalizar el agendamiento para mañana a las 10:00 am. ¡Muchas gracias!
+User: Listo, aquí va lo que falta. Soy Camila Torres. Confírmenme ya porfa que estoy corriendo 🙏 [SEND_MOCK_IMAGE]
+Bot: ¡Excelente! Con este último envío hemos completado el depósito total de *S/ 40.00*.
+
+Ya tenemos todo listo para asegurar tu espacio. Solo necesito que me confirmes tu *nombre completo* para poder registrar la cita en nuestro sistema. 
+
+¡En cuanto me lo envíes, procedo con el agendamiento! ✨
+User: Ana García. Porfa confírmame rápido que estoy a full con la boda 🙏🏻
+Bot: ¡Listo, Ana! Entiendo perfectamente las prisas por la boda, ¡felicidades!
+
+Tu cita ha sido agendada con éxito:
+
+*   *Servicio:* Maquillaje Profesional
+*   *Sede:* Av. Loreto
+*   *Fecha:* Martes 06 de enero (mañana)
+*   *Hora:* 10:00 am
+*   *Cliente:* Ana García
+*   *Estado:* Confirmado con depósito de S/ 40.00
+
+Recuerda llegar unos minutos antes para que podamos atenderte con total tranquilidad. ¡Te esperamos para que quedes radiante en ese día tan especial! ✨
+User: Perfecto, mil gracias!! Me salvaron. Nos vemos mañana, bye!
+Bot: ¡De nada, Ana! Es un placer para nosotros poder ayudarte en un momento tan importante. Que todo salga maravilloso en la boda. 
+
+¡Nos vemos mañana a las 10:00 am! *Bye* 👋🏻✨
+User: Perfecto, mil gracias!! Nos vemos mañana. Bye!
+Bot: ¡A ti, Ana! Nos vemos mañana. ¡Que tengas un lindo día! *Bye!* ✨👋🏻
+User: Listo, mil gracias! Bye!
+Bot: ¡De nada! Fue un gusto ayudarte. ¡Hasta pronto! 👋🏻✨
+User: Hola! Espera, necesito agendar una cita de Maquillaje Profesional para mañana a las 10am en Av. Loreto 🙏🏻 Es urgente!
+Bot: ¡Hola de nuevo, Ana! No te preocupes, ya tengo registrada tu cita en el sistema con todos los detalles que solicitaste:
+
+*   *Servicio:* Maquillaje Profesional
+*   *Sede:* Av. Loreto
+*   *Fecha:* Martes 06 de enero (mañana)
+*   *Hora:* 10:00 am
+*   *ID de cita:* 13
+
+¡Tu espacio ya está totalmente asegurado! Te esperamos mañana para dejarte radiante. ✨ ¿Necesitas ayuda con algo más?
+User: Ay genial, perfecto. Eso es todo, muchas gracias por la rapidez! Nos vemos mañana, bye 👋
+Bot: ¡Con gusto, Ana! Fue un placer atenderte rápidamente para darte tranquilidad. 
+
+¡Nos vemos mañana a las 10:00 am! ¡Que tengas un excelente día! *Bye* 👋🏻✨
+User: Perfecto, mil gracias me salvaron la vida!! Nos vemos mañana puntual. Chau! 👋🏻
+Bot: ¡De nada, Ana! Nos alegra mucho haberte ayudado. Te esperamos mañana puntualmente para tu cita. ¡Que tengas un gran día y felicidades por la boda! ¡Chau! 👋🏻✨

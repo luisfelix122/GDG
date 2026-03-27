@@ -1,0 +1,33 @@
+steps:
+  # 1. Build the container image
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-t', 'us-central1-docker.pkg.dev/$PROJECT_ID/googlespaagent-repo/googlespaagent-app:$COMMIT_SHA', '.']
+
+  # 2. Push the image to Artifact Registry
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['push', 'us-central1-docker.pkg.dev/$PROJECT_ID/googlespaagent-repo/googlespaagent-app:$COMMIT_SHA']
+
+  # 3. Deploy to Cloud Run
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: gcloud
+    args:
+      - 'run'
+      - 'deploy'
+      - 'googlespaagent-service' # Nombre de tu servicio en Cloud Run
+      - '--image'
+      - 'us-central1-docker.pkg.dev/$PROJECT_ID/googlespaagent-repo/googlespaagent-app:$COMMIT_SHA'
+      - '--region'
+      - 'us-central1'
+      - '--platform'
+      - 'managed'
+      - '--allow-unauthenticated' # Necesario para el Webhook de WhatsApp al inicio
+      # Aquí inyectamos la conexión a Neon DB y Vertex AI
+      # Es recomendable usar Secret Manager, pero para el POC puedes usar variables directas:
+      - '--set-env-vars'
+      - 'DATABASE_URL=$_DATABASE_URL,GOOGLE_API_KEY=$_GOOGLE_API_KEY,GOOGLE_CLOUD_PROJECT=$PROJECT_ID,GOOGLE_CLOUD_LOCATION=us-central1,WEBHOOK_VERIFY_TOKEN=$_WEBHOOK_VERIFY_TOKEN,WHATSAPP_API_TOKEN=$_WHATSAPP_API_TOKEN,PHONE_NUMBER_ID=$_PHONE_NUMBER_ID'
+
+images:
+  - 'us-central1-docker.pkg.dev/$PROJECT_ID/googlespaagent-repo/googlespaagent-app:$COMMIT_SHA'
+
+options:
+  logging: CLOUD_LOGGING_ONLY

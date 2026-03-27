@@ -1,0 +1,61 @@
+TEST CASE: TC010 - Flujo Completo con Pago Mock
+GOAL: Agendar Manicure en Santa Isabel, subir imagen de pago válida y obtener confirmación.
+PERSONA: Cliente decidido.
+--------------------
+User: Hola! Quiero agendar una cita para manicure en la sede Santa Isabel.
+Bot: ¡Hola! Qué gusto saludarte. Con gusto te ayudo con tu reserva de manicure en nuestra sede de *Santa Isabel*.
+
+Contamos con *Manicure Clásica* (S/ 20.00), *Uñas Acrílicas* y *Uñas Soft Gel*. ¿Cuál de ellas te gustaría realizarte?
+
+Además, por favor confírmame para qué *día* y *hora* deseas tu cita para verificar la disponibilidad. Recordándote que hoy es lunes 5 de enero de 2026.
+User: Hola, quiero la Manicure Clásica. Sería para mañana martes a las 4 pm.
+Bot: Lo siento, tuve un error interno.
+User: Uy, qué mal. ¿Puedo intentar de nuevo? Quiero agendar una manicure en Santa Isabel.
+Bot: ¡No te preocupes! El horario de mañana *martes 6 de enero a las 4:00 PM* para *Manicure Clásica* en la sede *Santa Isabel* está disponible.
+
+Para proceder con la reserva, por favor bríndame tu *nombre completo*. 
+
+Ten en cuenta que para confirmar la cita es necesario un adelanto de *S/ 10.00*. Una vez me des tu nombre, te daré los datos para el pago.
+User: Genial. Mi nombre es Lucía Gómez.
+Bot: Perfecto, Lucía. Para finalizar la reserva de tu manicure, por favor realiza el Yape de *S/ 10.00* al número de prueba terminación *083* a nombre de *Edith Med**.
+
+Envíame la captura del comprobante por aquí para confirmar tu cita. ¡Quedo atenta!
+User: Listo, ya hice el pago. Aquí tienes el comprobante. [SEND_MOCK_IMAGE]
+Bot: ¡Listo, Lucía! Tu pago ha sido confirmado y tu cita para *Manicure Clásica* ha quedado agendada con éxito.
+
+Aquí tienes los detalles de tu reserva:
+* *Sede:* Santa Isabel
+* *Fecha:* Martes 6 de enero de 2026
+* *Hora:* 4:00 PM
+* *Nombre:* Lucía Gómez
+* *Servicio:* Manicure Clásica
+
+¡Te esperamos mañana! Si tienes alguna otra consulta, no dudes en decirme.
+User: Perfecto, muchas gracias! Nos vemos.
+Bot: ¡De nada, Lucía! Fue un gusto ayudarte. ¡Nos vemos mañana en nuestra sede de Santa Isabel! Que tengas un excelente día. *¡Hasta pronto!*
+User: ¡Gracias! Nos vemos mañana. Chau.
+Bot: ¡A ti, Lucía! Cuídate mucho. *¡Chau!*
+User: Hola, quiero reservar una cita para manicure en Santa Isabel.
+Bot: ¡Hola de nuevo, Lucía! Veo que acabamos de agendar una cita para *Manicure Clásica* mañana martes 6 de enero a las 4:00 PM en la sede de Santa Isabel (Reserva #19).
+
+¿Deseas agendar una cita *adicional* o quizás buscabas un servicio diferente como *Uñas Acrílicas* o *Uñas Soft Gel*? Cuéntame cómo puedo ayudarte.
+User: Hola, sí, es esa misma. Mándame los datos de pago para confirmarla de una vez.
+Bot: Lucía, no te preocupes, ¡tu cita ya está *confirmada*! 
+
+Recibimos tu comprobante de pago de S/ 10.00 hace unos momentos y ya procesamos la reserva con éxito. Aquí tienes nuevamente los datos:
+
+* *Reserva #19*
+* *Servicio:* Manicure Clásica
+* *Sede:* Santa Isabel
+* *Fecha:* Martes 6 de enero
+* *Hora:* 4:00 PM
+
+No es necesario realizar ningún pago adicional por ahora. El saldo restante (S/ 10.00) lo cancelas directamente en la sede mañana después de tu servicio. 
+
+¡Te esperamos! ¿Hay algo más en lo que pueda ayudarte?
+User: Perfecto, muchas gracias. Nos vemos mañana. Chau!
+Bot: ¡De nada, Lucía! Un placer. ¡Nos vemos mañana! *¡Chau!*
+User: ¡Dale, muchas gracias! Nos vemos.
+Bot: ¡A ti, Lucía! Que tengas un lindo día. ¡Nos vemos mañana! *¡Chau!*
+User: ¡Dale, gracias! Nos vemos.
+Bot: ¡A ti! *¡Nos vemos!*

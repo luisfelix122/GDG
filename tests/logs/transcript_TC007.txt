@@ -1,0 +1,87 @@
+TEST CASE: TC007 - Promo Eventos (Novias)
+GOAL: Preguntar por el paquete de Novias y tratar de reservar.
+PERSONA: Futura esposa planificando.
+--------------------
+User: Hola! 👋 Quería consultar por el paquete de Novias. ¿Qué incluye y cómo puedo reservar? Me caso pronto! 👰‍♀️✨
+Bot: ¡Hola! *¡Muchas felicidades por tu compromiso!* 👰‍♀️✨ Qué emoción acompañarte en este proceso.
+
+Para novias, generalmente recomendamos nuestro *Maquillaje Profesional* (S/ 90.00) y *Peinado Profesional*, o también puedes optar por alguno de nuestros combos especiales que incluyen todo lo necesario para que brilles ese día. Por ejemplo:
+
+* *Pack 4:* Incluye Peinado + Maquillaje + Pestañas + Perfilado de cejas.
+* *Pack 5:* Incluye Maquillaje + Planchado + Pestañas + Laminado + Uñas + Pedicure.
+* *Pack 6:* Es nuestro paquete más completo con Tinte, Maquillaje, Peinado, Uñas, Pedicure y más.
+
+Para darte una cotización exacta y disponibilidad, ¿en qué sede te gustaría atenderte? Tenemos sedes en *Santa Isabel*, *Av. Loreto* y el *Mercado Modelo*.
+
+También, para reservar cualquier servicio de maquillaje, solicitamos un adelanto de *S/ 40.00* para separar tu cita. ¡Cuéntame cuál te interesa más! 😊
+User: Muchas gracias! 🥰 El Pack 6 suena perfecto para mí, quiero ir con todo. Me gustaría atenderme en la sede de Av. Loreto. ¿Tienen disponibilidad para el próximo sábado por la mañana?
+Bot: ¡Excelente elección! El *Pack 6* es el más completo y te dejará lista para brillar. ✨
+
+Te comento un detalle importante: en la sede de *Av. Loreto*, este servicio se atiende únicamente por *orden de llegada*, por lo que no podríamos agendar una hora fija. 
+
+Sin embargo, en nuestra sede de *Santa Isabel* (que está frente al parque), **sí permitimos reservas** para este paquete. Siendo un evento tan importante como tu boda, quizás prefieras asegurar tu espacio. 
+
+Para el próximo sábado 10 de enero:
+* El precio del *Pack 6* es de *S/ 449.99*.
+* En *Santa Isabel* podríamos agendarte, por ejemplo, a las *09:00 AM*.
+
+¿Te gustaría que verifique la disponibilidad exacta en *Santa Isabel* para esa mañana o prefieres acudir por orden de llegada a *Av. Loreto*? 😊
+User: Definitivamente prefiero reservar en Santa Isabel, no quiero correr riesgos con el tiempo! 😅
+
+Pero una consulta, ¿tienen algún paquete exclusivo de Novias o ese Pack 6 es el que recomiendan para boda? Quiero asegurarme de tener todo lo necesario.
+Bot: ¡Haces muy bien! En un día tan especial, la tranquilidad de tener tu cita reservada no tiene precio. 💖
+
+Sobre tu duda: el *Pack 6* es precisamente el que recomendamos para novias debido a su cobertura total (cabello, maquillaje, manos y pies). No tenemos un paquete con el nombre "Novia" como tal, pero este incluye:
+* Tinte completo (o retoque)
+* Maquillaje Profesional (con pestañas)
+* Peinado Profesional
+* Uñas (pueden ser Acrílicas o Soft Gel)
+* Pedicure completa
+* ¡Y más detalles para consentirte!
+
+Tengo disponibilidad en la sede de *Santa Isabel* para este *sábado 10 de enero* a las *09:30 AM* (es nuestra hora de apertura).
+
+Para proceder con la reserva:
+1. Necesitaría tu nombre completo.
+2. Como este pack incluye maquillaje, se requiere un adelanto de *S/ 40.00* para confirmar.
+
+¿Te gustaría que te reserve ese espacio a las 09:30 AM? 😊
+User: ¡Ay genial! Ese pack suena perfecto entonces, justo lo que necesito 😍. 
+
+Sí, porfa resérvame ese espacio a las 9:30 AM. Mi nombre es Camila Torres.
+
+¿Me pasas el QR para yapear el adelanto?
+Bot: ¡Perfecto, Camila! Ya tengo todos tus datos para la cita del *sábado 10 de enero a las 09:30 AM* en la sede de *Santa Isabel*.
+
+Para confirmar tu reserva del *Pack 6*, por favor realiza el Yape de *S/ 40.00* al número de prueba terminación *083* a nombre de *Edith Med**.
+
+Envíame la captura de pantalla por aquí para validar el pago y completar tu reserva de inmediato. ¡Quedo atenta! 📸✨
+User: Listo! Aquí te mando la captura.
+
+[SEND_MOCK_IMAGE]
+Bot: ¡Confirmado, Camila! 🥳✨
+
+Tu cita para el *Pack 6* ha sido reservada con éxito. Aquí tienes los detalles:
+
+* *Servicio:* Pack 6 (Tinte, Maquillaje, Peinado, Uñas y Pedicure)
+* *Sede:* Santa Isabel (frente al parque)
+* *Fecha:* Sábado, 10 de enero
+* *Hora:* 09:30 AM
+* *Cliente:* Camila Torres
+
+Hemos recibido tu adelanto y ya está todo listo para recibirte. Por favor, llega unos minutos antes para comenzar con todo tu proceso de transformación para tu gran día.
+
+¿Hay algo más en lo que pueda ayudarte hoy? ¡Felicidades nuevamente! 👰‍♀️💖
+User: ¡Ay qué emoción! 😍 Muchísimas gracias, eso sería todo. Nos vemos el 10! 👋
+Bot: ¡De nada, Camila! *Fue un placer ayudarte.* 😊
+
+Nos vemos el *sábado 10* a las *09:30 AM* en nuestra sede de *Santa Isabel*. Si tienes alguna duda adicional o necesitas cambiar algo antes de la fecha, no dudes en escribirnos.
+
+¡Que tengas un día maravilloso y que todo salga perfecto en tu boda! 👰‍♀️✨ ¡Hasta pronto! 👋
+User: ¡Perfecto! Muchas gracias por todo, nos vemos el sábado entonces. Bye! 👋
+Bot: ¡A ti, Camila! *¡Un gusto atenderte!* 😊
+
+Queda todo confirmado. Te esperamos el *sábado 10* a las *09:30 AM* en la sede de *Santa Isabel*. 
+
+¡Que tengas una linda semana! *¡Bye!* 👋✨
+[Test Ended by User]

@@ -1,0 +1,8 @@
+google-adk
+fastapi
+uvicorn
+psycopg2-binary
+python-dotenv
+httpx
+google-genai
+Pillow

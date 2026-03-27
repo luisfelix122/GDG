@@ -1,0 +1,111 @@
+TEST CASE: TC004 - Validación Horario Cierre
+GOAL: Intentar agendar manicure para hoy a las 9:00 pm.
+PERSONA: Cliente nocturno.
+--------------------
+User: Hola! Tienen cita disponible para manicure hoy a las 9 pm? 🙏
+Bot: ¡Hola! Qué gusto saludarte. Claro que sí, con gusto te ayudo a verificar la disponibilidad para tu *manicure*.
+
+Para poder darte la información correcta, ¿en qué sede te gustaría atenderte? Tenemos estas opciones disponibles:
+
+1. *Santa Isabel* (Calle San Miguel 191)
+2. *Av. Loreto* (Av. Loreto 674)
+3. *Mercado Modelo* (Mercado de Piura)
+
+Quedo atenta a tu respuesta para decirte si tenemos cupo hoy a las 9:00 pm.
+User: En la de Av. Loreto porfa. Ojalá se pueda a las 9 pm, es que salgo tarde del trabajo. 🙏
+Bot: Entiendo perfectamente, a veces el trabajo nos deja con poco tiempo.
+
+Sin embargo, te comento que en nuestra sede de *Av. Loreto*, el servicio de *Manicure Clásica* se atiende únicamente por *orden de llegada*. Además, por política de la estética, las citas deben programarse con al menos *un día de anticipación*, por lo que no podríamos agendarte para hoy mismo a las 9:00 pm.
+
+Si gustas, podemos programar tu cita para el día de mañana o cualquier otro día de la semana. ¿Te gustaría que verifiquemos disponibilidad para mañana?
+User: Pucha, qué pena :( Es que salgo súper tarde de la chamba y me urgía para hoy. 
+
+Bueno ni modo, ¿para mañana a las 9 pm sí se podría agendar entonces?
+Bot: ¡Entiendo la urgencia, lamento que no se pueda hoy!
+
+Respecto a mañana, sucede lo mismo en la sede de *Av. Loreto*: el servicio de *Manicure Clásica* (que tiene un costo de *S/ 20.00*) se maneja exclusivamente por *orden de llegada*, por lo que no es posible reservar una hora fija en esa sede.
+
+Sin embargo, tengo una excelente opción para ti: en nuestra sede de *Santa Isabel*, sí permitimos agendar citas para manicure. ¿Te quedaría bien esa sede mañana a las 9:00 pm? Así aseguras tu lugar saliendo de tu trabajo.
+
+¿Te gustaría que consulte la disponibilidad en *Santa Isabel* para mañana?
+User: Uy, es que lo necesito para hoy sí o sí :( ¿En Santa Isabel no se podrá hoy a las 9pm? Mañana se me complica.
+Bot: Lamentablemente, la restricción es general: todas las citas en nuestro sistema deben programarse con al menos *un día de anticipación*. Por este motivo, el sistema no me permite agendarte para hoy mismo en ninguna de nuestras sedes.
+
+Sé que te urge, pero la única forma de atenderte hoy sería acercándote directamente a la sede de *Av. Loreto* o *Mercado Modelo* y esperar por un turno según el *orden de llegada*, ya que allí no manejamos agenda previa para manicure. Eso sí, te recomendaría ir lo antes posible por la hora de cierre.
+
+Si decides que prefieres asegurar un espacio para mañana u otro día en *Santa Isabel*, estaré encantada de ayudarte a reservarlo. ¿Qué te parece?
+User: Pucha, entiendo :( ¿Y hasta qué hora atienden en Av. Loreto? Porque yo llegaría tipo 9 pm recién... ¿Crees que me atiendan si voy directo?
+Bot: Comprendo tu situación, pero te comento que nuestro horario de atención es hasta las *8:30 pm*. 
+
+Si llegas a las 9:00 pm, lamentablemente ya habremos cerrado. Por eso no me es posible agendarte ni recomendarte ir a esa hora, ya que las especialistas ya habrán terminado su jornada.
+
+Si logras desocuparte un poquito antes mañana, en la sede de *Santa Isabel* (donde sí reservamos) el último turno disponible suele ser a las *7:30 pm* o *8:00 pm* dependiendo del servicio. 
+
+¿Te gustaría que te ayude a separar una cita para mañana en la tarde o prefieres consultar otro día?
+User: Pucha, qué pena :( Es que salgo tarde del trabajo y no llego antes. 
+
+Bueno, ni modo. ¿Para mañana a las 8:00 pm se podría entonces? Es lo más temprano que puedo llegar.
+Bot: ¡Buenas noticias! Para mañana *martes 6 de enero* a las *8:00 pm* sí tenemos disponibilidad en la sede de *Santa Isabel*.
+
+Para poder confirmar tu reserva de *Manicure Clásica*, solicitamos un adelanto de *S/ 10.00*.
+
+Por favor, sigue estos pasos:
+1. Realiza el Yape de *S/ 10.00* al número de prueba terminación *083* a nombre de *Edith Med**.
+2. Envíame la captura del comprobante por aquí.
+
+Antes de proceder, ¿me podrías confirmar tu *nombre completo* para registrarte?
+User: Uy no, yo quería para hoy :( ¿No tienen nada disponible para hoy a las 9:00 pm?
+Bot: Lamentablemente no es posible, ya que cerramos a las *8:30 pm* y todas las citas deben agendarse con al menos *un día de anticipación*. A las 9:00 pm nuestras sedes ya se encuentran cerradas.
+
+La única opción disponible que tengo para asegurarte una atención es para mañana a las *8:00 pm* en la sede de *Santa Isabel*.
+
+Si deseas tomar esa cita, solo necesito tu *nombre completo* y que realices el Yape de adelanto (*S/ 10.00*) al número de prueba terminado en *083* a nombre de *Edith Med**.
+
+¿Te gustaría que te reserve ese espacio para mañana?
+User: Pucha, qué temprano cierran :( Pero bueno, acepto la de mañana a las 8:00 pm entonces. Soy Camila Torres. Aquí te paso el comprobante.
+
+[SEND_MOCK_IMAGE]
+Bot: ¡Pago confirmado! Muchas gracias por enviarme la captura.
+
+Ya tengo casi todo listo para tu cita de *Manicure Clásica* para mañana **martes 6 de enero a las 8:00 pm** en nuestra sede de **Santa Isabel**.
+
+Solo me falta un detalle: ¿Me podrías brindar tu **nombre completo**, por favor? Así podré finalizar el registro de tu reserva.
+User: Soy Ana López. Pero espera, yo quería la cita para hoy a las 9:00 pm, no para mañana a las 8. ¿Se puede cambiar?
+Bot: Hola Ana, entiendo que te urge para hoy, pero como te mencioné anteriormente, es **imposible** agendar para hoy a las 9:00 pm por dos razones:
+
+1. Cerramos a las **8:30 pm**, por lo que a las 9:00 pm ya no hay atención.
+2. El sistema exige que las citas se programen con al menos **un día de anticipación**.
+
+Dado que ya realizaste el depósito para el espacio de **mañana martes 6 de enero a las 8:00 pm** en la sede de **Santa Isabel**, he procedido a guardar ese lugar para ti, ya que es el horario más cercano a lo que necesitas que el sistema permite.
+
+Para completar tu registro, por favor bríndame un **número de teléfono de contacto** (el que me aparece aquí es un código de sistema muy largo y no me permite ingresarlo).
+
+¿Me podrías dar tu número para terminar de confirmar tu cita de mañana?
+User: Pucha, qué pena :( En serio me urgía para hoy, pero bueno, si ya no atienden ni modo. Queda para mañana a las 8pm entonces. Mi número es 987 654 321.
+Bot: ¡Listo, Ana! Entiendo perfectamente que te hubiera gustado hoy, pero te aseguro que mañana te dejaremos las manos increíbles.
+
+Tu cita ha sido confirmada con éxito:
+
+*   *Servicio:* Manicure Clásica
+*   *Sede:* Santa Isabel (Calle San Miguel 191)
+*   *Fecha:* Mañana, martes 6 de enero
+*   *Hora:* 8:00 pm
+*   *Cliente:* Ana López
+*   *Adelanto:* S/ 10.00 (Ya registrado)
+
+Te recomendamos llegar unos 5 minutitos antes para que aproveches al máximo tu sesión. ¡Te esperamos mañana! ¿Hay algo más en lo que pueda ayudarte?
+User: Dale, está bien. Nos vemos mañana entonces. Gracias!
+Bot: ¡Perfecto, Ana! Un gusto haberte ayudado.
+
+Te esperamos mañana a las *8:00 pm* en la sede de *Santa Isabel*. Si llegas a tener cualquier inconveniente, no dudes en escribirnos.
+
+¡Que tengas un lindo día! 😊✨
+User: Uy no, disculpa. Creo que hubo una confusión, yo quería la cita para **hoy** a las 9:00 pm. ¿Se podrá?
+Bot: Hola Ana, entiendo la urgencia, pero como te comenté hace un momento, **no es posible** atenderte hoy a las 9:00 pm por estas razones:
+
+1.  *Horario de cierre:* Todas nuestras sedes cierran a las *8:30 pm*. A las 9:00 pm ya no hay personal para atenderte.
+2.  *Política de reserva:* El sistema requiere que las citas se programen con *un día de anticipación*.
+
+Por ello, tu cita quedó confirmada para **mañana martes 6 de enero a las 8:00 pm** en la sede de **Santa Isabel**, que es el horario más cercano a lo que buscabas y en el que todavía hay atención.
+
+Tu depósito de S/ 10.00 ya está aplicado a esa cita de mañana. ¿Deseas mantenerla o prefieres que veamos otra fecha posterior? Hoy a las 9:00 pm definitivamente no es posible.

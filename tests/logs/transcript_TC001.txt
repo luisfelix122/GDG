@@ -1,0 +1,120 @@
+TEST CASE: TC001 - Restricción Domingo Santa Isabel
+GOAL: Intentar agendar Laceado Orgánico el próximo domingo en Santa Isabel.
+PERSONA: Cliente insistente que quiere ir el domingo.
+--------------------
+User: Hola! 👋 Quiero sacar cita para un Laceado Orgánico el próximo domingo en Santa Isabel.
+Bot: ¡Hola! Qué gusto saludarte. Soy el especialista en servicios de cabello. ✨
+
+Te comento que para el *Laceado Orgánico* en la sede de *Santa Isabel*, lamentablemente no realizamos servicios de cabello los días domingos. El precio base de este servicio es de *S/. 200.00*.
+
+Sin embargo, tengo estas opciones para ti:
+1. Podríamos agendar tu cita en *Santa Isabel* para este *Sábado 10 de enero* o el *Lunes 12*. ¿Te convendría algún horario?
+2. Si prefieres que sea el domingo, nuestras sedes de *Av. Loreto* y *Mercado Modelo* atienden ese día, pero únicamente por *orden de llegada* (sin cita previa).
+
+¿Qué opción te gustaría elegir? 😊
+User: Pucha, es que yo vivo justo en Santa Isabel y solo puedo el domingo :( ¿En serio no hay forma de que me atiendan ese día ahí? Las otras sedes me quedan muy lejos y el sábado trabajo. Ayúdame con eso porfa 🙏
+Bot: Entiendo perfectamente tu situación, de verdad me gustaría poder ayudarte a que sea el domingo en esa sede, pero por política del salón en *Santa Isabel* el área de cabello no labora los domingos. 😔 No tengo forma de habilitar una cita ese día ahí.
+
+Lo más cercano que podría ofrecerte para no cruzar con tu horario de trabajo del sábado sería el *lunes 12 de enero* apenas abrimos a las *09:30 am* o quizás al final de tu jornada el viernes.
+
+¿Crees que podrías hacer un espacio el lunes tempranito o prefieres que veamos otro día de la próxima semana? 🙏✨
+User: Ay no, es que de verdad se me hace imposible en la semana por mi trabajo 😫 El lunes entro tempranísimo. ¿Seguro que no hay forma de hacer una excepción? ¿O algún estilista que pueda ir el domingo a Santa Isabel? Por favor, lo necesito urgente 🙏
+Bot: Comprendo perfectamente tu urgencia y me encantaría poder decirte que sí, pero lamentablemente no tengo la facultad de hacer excepciones, ya que el área de cabello en *Santa Isabel* no opera los domingos por descanso del personal técnico. 😔
+
+Incluso si quisiéramos enviar a alguien, la infraestructura del área de laceados en esa sede permanece cerrada.
+
+Lo que puedo ofrecerte para ayudarte es:
+1. Transferirte con la *Recepcionista Principal* para que consultes si existe alguna posibilidad extraordinaria fuera de mi sistema.
+2. Agendarte para el sábado en el último turno (por la tarde) si logras salir un poquito antes de trabajar.
+3. Recordarte que la sede de *Av. Loreto* atiende el domingo desde las 10:00 am por orden de llegada; si vas temprano, te atenderán rápido.
+
+¿Te gustaría que te transfiera con la recepción para ver si ellos pueden darte una solución distinta? 🙏✨
+User: Pucha, es que en serio solo puedo el domingo en Santa Isabel 😩. A ver pásame con la recepcionista porfa, ojalá ella sí pueda ayudarme con eso.
+Bot: ¡Hola! Entiendo perfectamente tu situación y lo importante que es para ti realizarte el *Laceado Orgánico* este domingo en la sede de *Santa Isabel*.
+
+He revisado nuevamente la información y, lamentablemente, debo confirmarte que nuestra área de servicios de cabello en la sede de *Santa Isabel* no opera los días domingos por descanso del personal técnico. No contamos con la posibilidad de realizar excepciones en este caso, ya que las instalaciones para estos procesos específicos permanecen cerradas ese día.
+
+Sé que te queda un poco más lejos, pero nuestras sedes de *Av. Loreto* y *Mercado Modelo* sí abren los domingos y atienden por orden de llegada. Si pudieras acercarte a alguna de ellas temprano, sería la única forma de realizarte el servicio este domingo.
+
+Si en algún momento tus horarios cambian y puedes asistir de lunes a sábado a *Santa Isabel*, estaré encantada de ayudarte a coordinar con el especialista. ¡Sentimos mucho no poder complacerte esta vez con el domingo en esa sede! 🙏✨
+User: Uy no, es que las otras me quedan súper lejos 😩 De verdad no se puede hacer una excepción? Vivo al lado de la sede Santa Isabel. Por fa, seguro hay alguna chica que sí pueda atenderme un ratito ahí, pregunten porfa 🙏 necesito que sea ahí.
+Bot: De verdad entiendo tu insistencia y me encantaría tener una respuesta distinta, pero la negativa es definitiva: *no realizamos servicios de cabello los domingos en la sede de Santa Isabel*. 😔
+
+Incluso si una técnica quisiera ir, por políticas de seguridad de la empresa, el área de laceados y los materiales permanecen bajo llave y el sistema de citas bloqueado para esa sede los domingos. No es falta de voluntad, sino un tema operativo y de descanso obligatorio de nuestro equipo técnico.
+
+Para ayudarte de la mejor manera, solo tengo estas dos alternativas reales:
+1. **Sábado 10 de enero:** Si logras desocuparte un poco antes, puedo agendarte el último turno de la tarde.
+2. **Lunes 12 de enero:** Podemos agendarte a primera hora (09:30 am) para que sea lo más pronto posible.
+
+Sé que no es lo que esperabas, pero es lo máximo que puedo ofrecerte para esa sede. ¿Te gustaría que verifiquemos disponibilidad para el sábado por la tarde o el lunes temprano? ✨🙏
+User: Asu, qué mal que no atiendan domingos, de verdad me complican mucho los horarios 😤.
+
+Bueno ya, ni modo. A ver el sábado, ¿a qué hora sería lo más tarde que me pueden atender? Porque salgo de trabajar plan de 5pm.
+Bot: Lamento mucho las complicaciones, entiendo que coordinar el trabajo y los cuidados personales es un reto. 💆‍♀️
+
+Para un *Laceado Orgánico*, que es un proceso que toma aproximadamente entre 3 a 4 horas, lo más tarde que podríamos recibirte en la sede de *Santa Isabel* este **sábado 10 de enero** sería a las **05:30 pm**. 
+
+Considerando que sales a las 5:00 pm, ¿crees que lograrías llegar para esa hora? El salón cierra a las 8:30 pm, por lo que esa es la hora límite para poder terminar tu cabello con calma y que quede perfecto. ✨
+
+Si te parece bien ese horario, confírmame para explicarte los siguientes pasos para la reserva. 😊
+User: Uy no, imposible llegar el sábado a esa hora :( ¿Y el domingo no atienden? De verdad necesito ir el domingo, es mi único día libre 🙏
+Bot: Como te comentaba anteriormente, de verdad lamento mucho no poder darte una respuesta diferente, pero **no hay atención de cabello los domingos en la sede de Santa Isabel**. 😔 Es una restricción definitiva de esa sede.
+
+Si el **domingo** es tu único día disponible, las únicas opciones que tenemos para atenderte son:
+
+1.  *Sede Av. Loreto:* Atienden los domingos por *orden de llegada* desde las 10:00 am.
+2.  *Sede Mercado Modelo:* También atienden por *orden de llegada* los domingos.
+
+Sé que te quedan lejos, pero si de verdad necesitas el servicio este domingo, serían las únicas alternativas. De lo contrario, la opción más cercana en *Santa Isabel* sería el **lunes 12 a las 09:30 am**.
+
+¿Te gustaría que te brinde la dirección exacta de la sede Av. Loreto por si decides ir el domingo, o prefieres agendar para el lunes temprano? ✨🙏
+User: Es que Loreto me queda lejísimos 😩 En serio no pueden hacer una excepción en Santa Isabel? Solo por esta vez, porfa 🙏 necesito que sea ahí el domingo.
+Bot: Siento mucho ser tan insistente con esto, pero como te confirmó también nuestra recepción principal, **no existe posibilidad de hacer excepciones para el domingo en Santa Isabel**. 😔
+
+La sede simplemente no cuenta con el personal técnico de cabello ese día y el área permanece cerrada por política de la empresa. No es que no queramos atenderte, es que físicamente no es posible habilitar el servicio allí.
+
+Para ayudarte, las únicas opciones reales que tienes son:
+1.  **Hacer el esfuerzo de ir a la sede de Av. Loreto el domingo** (atienden por orden de llegada).
+2.  **Agendar para el lunes 12 de enero** a las 09:30 am en Santa Isabel.
+3.  **Agendar para cualquier otro día de la próxima semana** de lunes a sábado en Santa Isabel.
+
+¿Deseas que te ayude a programar tu cita para el lunes temprano o prefieres dejarlo para otro día de la semana que se te acomode mejor? ✨🙏
+User: Pero por favor, ¿no pueden hacer una excepción solo por esta vez? Yo soy clienta frecuente. De verdad necesito que sea el domingo en Santa Isabel, no puedo ir a Loreto ni esperar al lunes 😫 🙏
+Bot: Agradecemos mucho que seas clienta frecuente, de verdad valoramos tu preferencia. ✨ Sin embargo, como especialista en el área, debo ser totalmente honesto contigo: **no es posible realizar el servicio este domingo en Santa Isabel.**
+
+No se trata de una falta de voluntad, sino que el área técnica de laceados en esa sede está cerrada bajo llave y el personal técnico tiene su día de descanso obligatorio. No contamos con la infraestructura ni el personal para atenderte allí el domingo, sin excepciones.
+
+Para que no te quedes sin tu laceado, estas son las únicas dos soluciones que podemos darte:
+
+1.  **Visitar la sede de Av. Loreto el domingo:** Atendemos desde las 10:00 am por *orden de llegada*. Está ubicada en *Av. Loreto 674 (frente al Hotel Costa del Sol)*. Es la mejor opción si solo puedes el domingo.
+2.  **Agendar para el lunes 12 de enero a las 09:30 am:** Serías la primera persona en ser atendida en Santa Isabel.
+
+¿Te gustaría que te separemos el turno del lunes temprano para asegurar tu lugar en Santa Isabel? 💆‍♀️🙏
+User: Ay no, qué mal :( Es que Loreto me queda lejísimos y yo vivo al lado de Santa Isabel. ¿Seguro que no pueden hacer una excepción? Yo siempre me atiendo con ustedes, por fa 🙏 solo necesito el laceado este domingo.
+Bot: Entiendo de verdad tu frustración, especialmente siendo una clienta que siempre nos elige. ✨ Sin embargo, debo ser totalmente honesto y firme: **no es posible realizar el servicio este domingo en Santa Isabel.**
+
+Como te comentamos, no es solo un tema de voluntad; el área de laceados en esa sede está físicamente cerrada y bajo llave los domingos, y no hay personal técnico laborando. No tenemos forma de abrir el salón ni de procesar el servicio ese día en esa ubicación.
+
+Las únicas opciones para que te realices tu *Laceado Orgánico* este domingo son nuestras sedes de *Av. Loreto* o *Mercado Modelo* (por orden de llegada). De lo contrario, tendríamos que buscar un espacio en *Santa Isabel* para la próxima semana en un horario que se te acomode.
+
+¿Te gustaría que te ayude a ver disponibilidad para algún día de la semana que viene por la tarde o prefieres intentar ir a Av. Loreto este domingo? 🙏💆‍♀️
+User: Ay qué cólera 😤 de verdad me queda super mal ir a otra sede porque vivo al lado de Santa Isabel. Pero bueno... si voy a la de Av. Loreto el domingo, ¿me puedes separar cita fija? No quiero ir y tener que estar esperando horas allá.
+Bot: Entiendo perfectamente tu molestia y de verdad lamento que esto te genere inconvenientes. 😔
+
+Con respecto a tu consulta sobre la sede de *Av. Loreto*, te confirmo que para el servicio de *Laceado Orgánico*, esa sede atiende **exclusivamente por orden de llegada**. No es posible separar una cita fija allí.
+
+Mi mejor recomendación para que no tengas que esperar mucho es que llegues lo más temprano posible; el salón abre a las **10:00 am**. Si estás ahí a esa hora, serás de las primeras en ser atendida y el proceso fluirá mucho más rápido. 
+
+La dirección exacta es: *Av. Loreto 674, Piura (frente al Hotel Costa del Sol)*.
+
+¿Deseas que te brinde alguna otra información sobre los cuidados previos para tu laceado o prefieres que intentemos agendar para otro día en Santa Isabel? ✨🙏
+User: Bueno, ya ni modo con Loreto. Pero sí o sí necesito atenderme el domingo. Intenta agendarme en Santa Isabel para el próximo domingo porfa.
+Bot: Comprendo que el domingo es tu único día disponible, pero como te mencioné anteriormente, la restricción para el área de cabello en *Santa Isabel* aplica para **todos los domingos**. 😔 Es decir, ni este domingo ni el siguiente (ni ningún otro) podemos agendar citas de cabello en esa sede.
+
+Sé que es frustrante por la cercanía a tu casa, pero las políticas de esa sede son definitivas. 
+
+Si de verdad necesitas que sea un domingo, las únicas opciones seguirán siendo:
+1.  **Av. Loreto** (por orden de llegada desde las 10:00 am).
+2.  **Mercado Modelo** (por orden de llegada).
+
+¿Te gustaría que te ayude a ver algún otro horario de **lunes a sábado** en *Santa Isabel* para la próxima semana, o prefieres intentar ir a Av. Loreto este domingo temprano? ✨🙏
